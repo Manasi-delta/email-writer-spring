@@ -30,7 +30,6 @@ To build a **RESTful backend service** using **Spring Boot** that:
 * **Google Gemini Generative AI API**
 * **Maven**
 * **Postman (Testing)**
-* **Render (Deployment)**
 * **Git & GitHub (Version Control)**
 
 ---
@@ -152,6 +151,6 @@ This application can be extended further by adding:
 * Authentication
 * Email sending functionality
 * Multiple language support
-*Deployment
+* Deployment
 
 ---
