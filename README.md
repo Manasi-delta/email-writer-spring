@@ -127,26 +127,6 @@ App runs on:
 http://localhost:8083
 ```
 
----
-
-## ☁️ Deployment
-
-The application is deployed on **Render** using:
-
-* Build Command:
-
-```bash
-./mvnw clean package -DskipTests
-```
-
-* Start Command:
-
-```bash
-java -jar target/*.jar
-```
-
----
-
 ## ✅ Key Features
 
 * AI-generated email replies
