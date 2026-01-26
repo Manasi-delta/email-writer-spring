@@ -117,7 +117,7 @@ private String apiKey;
 ## 🚀 How to Run Locally
 
 ```bash
-./mvnw clean spring-boot:run
+mvnw spring-boot:run
 ```
 
 App runs on:
